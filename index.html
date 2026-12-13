@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ôn luyện HSK 1–6 (HSK 3.0)</title>
-<meta name="description" content="App miễn phí ôn luyện từ vựng HSK 1–6 theo danh sách HSK 3.0, giải thích tiếng Việt, ví dụ có pinyin, phát âm, kiểm tra hằng ngày và ôn tập ngắt quãng.">
+<meta name="description" content="App miễn phí ôn luyện HSK 1–6 theo danh sách HSK 3.0: từ vựng giải thích tiếng Việt, bài khoá có pinyin và bản dịch, dạy viết chữ Hán theo thứ tự nét, kiểm tra hằng ngày và ôn tập ngắt quãng.">
 <link rel="stylesheet" href="style.css">
 <script>
   var LV = 6, CH = false;
@@ -12,6 +12,7 @@
   if (!(LV >= 1 && LV <= 6)) LV = 6;
   window.HSK_LEVEL = LV; window.HSK_CHOSEN = CH;
   document.write('<script src="data/' + (LV === 6 ? 'vocab' : 'vocab' + LV) + '.js"><\/script>');
+  document.write('<script src="data/texts' + LV + '.js"><\/script>');
   if (LV === 6) ['grammar', 'readings', 'listening', 'prompts'].forEach(function (f) { document.write('<script src="data/' + f + '.js"><\/script>'); });
 </script>
 </head>
@@ -21,6 +22,8 @@
   <nav id="nav">
     <a href="#/home">Trang chủ</a>
     <a href="#/lesson">Bài học hôm nay</a>
+    <a href="#/texts">Bài khoá</a>
+    <a href="#/write">Viết chữ</a>
     <a href="#/review">Ôn tập</a>
     <a href="#/tests">Kiểm tra</a>
     <a href="#/progress">Tiến độ</a>
@@ -35,6 +38,9 @@
 </header>
 <main id="main"></main>
 <footer class="foot" id="footText"></footer>
+<script src="lib/hanzi-writer.min.js"></script>
+<script src="data/hanzi/chars.js"></script>
+<script src="features.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

@@ -1,0 +1,197 @@
+# 你好！我叫阿南 | Xin chào! Mình là A Nam | Chào hỏi, giới thiệu tên và quốc tịch
+阿南：你好！ | Chào bạn!
+小雨：你好！你叫什么名字？ | Chào bạn! Bạn tên là gì?
+阿南：我叫阿南。你呢？ | Mình tên là A Nam. Còn bạn?
+小雨：我叫小雨。你是哪国人？ | Mình tên là Tiểu Vũ. Bạn là người nước nào?
+阿南：我是越南人。你是中国人吗？ | Mình là người Việt Nam. Bạn là người Trung Quốc à?
+小雨：是，我是北京人。认识你很高兴！ | Đúng, mình là người Bắc Kinh. Rất vui được làm quen với bạn!
+阿南：认识你，我也很高兴！ | Mình cũng rất vui được làm quen với bạn!
+? 阿南是哪国人？ ~ A Nam là người nước nào? | *越南人 | 中国人 | 北京人
+? 小雨是哪里人？ ~ Tiểu Vũ là người ở đâu? | *北京人 | 越南人 | 不知道
+? 他们认识了，觉得怎么样？ ~ Họ quen nhau rồi, cảm thấy thế nào? | *很高兴 | 很累 | 不高兴
+! 你叫什么名字？ Hỏi tên: 叫 jiào (gọi là) + tên. Trả lời: 我叫……。Câu hỏi không dùng 吗 vì đã có từ để hỏi 什么.
+! 你呢？ = "Còn bạn thì sao?" — dùng 呢 để hỏi lại câu vừa được hỏi, rất hay dùng khi nói chuyện.
+
+# 这是我的家 | Đây là gia đình mình | Gia đình
+- 我叫阿南，今年二十岁。 | Mình tên là A Nam, năm nay hai mươi tuổi.
+- 我家有五口人：爸爸、妈妈、哥哥、妹妹和我。 | Nhà mình có năm người: bố, mẹ, anh trai, em gái và mình.
+- 爸爸是医生，在医院工作。 | Bố là bác sĩ, làm việc ở bệnh viện.
+- 妈妈是老师，她很喜欢她的学生。 | Mẹ là giáo viên, mẹ rất yêu quý học sinh của mình.
+- 哥哥二十五岁，他在一个大学工作。 | Anh trai hai mươi lăm tuổi, anh ấy làm việc ở một trường đại học.
+- 妹妹十岁，是小学生，她很爱笑。 | Em gái mười tuổi, là học sinh tiểu học, em rất hay cười.
+- 我爱我的家！ | Mình yêu gia đình mình!
+? 阿南家有几口人？ ~ Nhà A Nam có mấy người? | *五口 | 四口 | 三口
+? 阿南的爸爸在哪儿工作？ ~ Bố A Nam làm việc ở đâu? | *医院 | 大学 | 学校
+? 谁是小学生？ ~ Ai là học sinh tiểu học? | *妹妹 | 哥哥 | 阿南
+! 口 kǒu là lượng từ đếm số người trong gia đình: 我家有五口人. Khi đếm người nói chung dùng 个: 三个人.
+! 在 + nơi chốn + động từ: 在医院工作 (làm việc ở bệnh viện). Người Việt hay nói sai thành 工作在医院.
+
+# 今天几月几号？ | Hôm nay ngày mấy tháng mấy? | Ngày tháng, sinh nhật
+阿南：小雨，今天几月几号？ | Tiểu Vũ, hôm nay ngày mấy tháng mấy?
+小雨：今天九月十号，星期三。 | Hôm nay là ngày mười tháng chín, thứ Tư.
+阿南：明天是我朋友的生日。 | Ngày mai là sinh nhật bạn mình.
+小雨：是吗？你想送他什么？ | Thế à? Bạn muốn tặng bạn ấy cái gì?
+阿南：我想送他一本书。你的生日是几月几号？ | Mình muốn tặng bạn ấy một quyển sách. Sinh nhật bạn là ngày mấy tháng mấy?
+小雨：我的生日是十二月一号。 | Sinh nhật mình là ngày một tháng mười hai.
+阿南：好，我记住了！ | Được, mình nhớ rồi!
+? 今天星期几？ ~ Hôm nay thứ mấy? | *星期三 | 星期四 | 星期天
+? 阿南想送朋友什么？ ~ A Nam muốn tặng bạn cái gì? | *一本书 | 一个手机 | 一杯茶
+? 小雨的生日是哪天？ ~ Sinh nhật Tiểu Vũ là ngày nào? | *十二月一号 | 九月十号 | 九月十一号
+! Thứ tự ngày tháng trong tiếng Trung là từ lớn đến nhỏ: năm → tháng → ngày → thứ. Ví dụ: 九月十号，星期三 (thứ Tư, ngày 10 tháng 9) — ngược với tiếng Việt.
+! 星期一 đến 星期六 là thứ Hai đến thứ Bảy; Chủ nhật là 星期天 hoặc 星期日.
+
+# 现在几点？ | Bây giờ mấy giờ? | Giờ giấc, một ngày học tập
+- 我每天早上七点起床，七点半吃早饭。 | Mỗi ngày mình dậy lúc bảy giờ sáng, bảy rưỡi ăn sáng.
+- 八点我去学校上课。 | Tám giờ mình đến trường đi học.
+- 中午十二点，我和同学一起吃午饭。 | Mười hai giờ trưa, mình ăn trưa cùng các bạn cùng lớp.
+- 下午我在图书馆学习汉语。 | Buổi chiều mình học tiếng Trung ở thư viện.
+- 晚上六点我回家，跟爸爸妈妈一起吃晚饭。 | Sáu giờ tối mình về nhà, ăn tối cùng bố mẹ.
+- 晚上十一点我睡觉。 | Mười một giờ đêm mình đi ngủ.
+- 你每天几点起床？ | Mỗi ngày bạn dậy lúc mấy giờ?
+? 阿南几点去学校？ ~ A Nam đi học lúc mấy giờ? | *八点 | 七点 | 七点半
+? 下午阿南在哪儿学习？ ~ Buổi chiều A Nam học ở đâu? | *图书馆 | 家里 | 医院
+? 阿南跟谁一起吃晚饭？ ~ A Nam ăn tối với ai? | *爸爸妈妈 | 同学 | 老师
+! Thời gian đứng TRƯỚC động từ: 我七点起床 (không nói 我起床七点).
+! 半 bàn = rưỡi: 七点半 = 7 giờ 30. 一刻 không có ở HSK1, cứ dùng 七点十五分 cũng được.
+
+# 这个多少钱？ | Cái này bao nhiêu tiền? | Mua sắm
+阿南：请问，这个苹果多少钱一斤？ | Cho hỏi, táo này bao nhiêu tiền một cân?
+服务员：五块钱一斤。 | Năm đồng một cân.
+阿南：太贵了！三块，行吗？ | Đắt quá! Ba đồng được không?
+服务员：不行，四块吧。 | Không được, bốn đồng nhé.
+阿南：好，我要两斤。 | Được, tôi lấy hai cân.
+服务员：两斤八块。你还要别的吗？ | Hai cân tám đồng. Bạn còn lấy gì khác không?
+阿南：不要了，谢谢！ | Không lấy nữa, cảm ơn!
+? 苹果最后多少钱一斤？ ~ Cuối cùng táo bao nhiêu tiền một cân? | *四块 | 五块 | 三块
+? 阿南买了几斤？ ~ A Nam mua mấy cân? | *两斤 | 一斤 | 三斤
+? 阿南一共给了多少钱？ ~ A Nam trả tổng cộng bao nhiêu tiền? | *八块 | 十块 | 六块
+! 块 kuài là cách nói "đồng" (nhân dân tệ) trong khẩu ngữ; trên giấy tờ viết 元 yuán.
+! 两 liǎng dùng trước lượng từ: 两斤, 两个人. Không nói 二斤. Khi đếm số thì dùng 二: 一、二、三.
+! 太……了 = quá…: 太贵了 (đắt quá).
+
+# 我们去吃饭吧 | Chúng mình đi ăn cơm nhé | Ăn uống, gọi món
+小雨：阿南，你饿了吗？ | A Nam, bạn đói chưa?
+阿南：很饿！我们去吃饭吧。 | Đói lắm! Chúng mình đi ăn cơm đi.
+小雨：好。你想吃什么？ | Được. Bạn muốn ăn gì?
+阿南：我想吃面条儿。你呢？ | Mình muốn ăn mì. Còn bạn?
+小雨：我想吃米饭和菜。你喝什么？ | Mình muốn ăn cơm với thức ăn. Bạn uống gì?
+阿南：我喝茶。中国茶非常好喝。 | Mình uống trà. Trà Trung Quốc rất ngon.
+小雨：这个饭店的包子也很好吃，我们也要一些吧！ | Bánh bao của nhà hàng này cũng rất ngon, chúng mình gọi thêm một ít nhé!
+? 阿南想吃什么？ ~ A Nam muốn ăn gì? | *面条儿 | 米饭 | 包子
+? 阿南喝什么？ ~ A Nam uống gì? | *茶 | 水 | 牛奶
+? 小雨说这个饭店的什么也很好吃？ ~ Tiểu Vũ nói món gì của nhà hàng này cũng ngon? | *包子 | 面条儿 | 鸡蛋
+! 吧 ba ở cuối câu dùng để rủ rê, đề nghị: 我们去吃饭吧 (Chúng ta đi ăn đi).
+! 好吃 (ngon — đồ ăn), 好喝 (ngon — đồ uống). 好 + động từ = dễ/hay để làm gì đó.
+
+# 今天天气怎么样？ | Hôm nay thời tiết thế nào? | Thời tiết
+阿南：今天天气怎么样？ | Hôm nay thời tiết thế nào?
+小雨：今天很冷，外边下雨了。 | Hôm nay rất lạnh, bên ngoài mưa rồi.
+阿南：北京的冬天太冷了！河内不太冷。 | Mùa đông Bắc Kinh lạnh quá! Hà Nội không lạnh lắm.
+小雨：你多穿一点儿衣服吧。 | Bạn mặc thêm chút quần áo đi.
+阿南：好。明天天气怎么样？ | Được. Thời tiết ngày mai thế nào?
+小雨：明天不下雨，但是有风。 | Ngày mai không mưa, nhưng có gió.
+阿南：那我们明天去公园吧！ | Thế ngày mai chúng mình đi công viên nhé!
+? 今天天气怎么样？ ~ Hôm nay thời tiết thế nào? | *很冷，下雨了 | 很热 | 有风，不冷
+? 小雨让阿南做什么？ ~ Tiểu Vũ bảo A Nam làm gì? | *多穿衣服 | 去公园 | 回家睡觉
+? 明天天气怎么样？ ~ Ngày mai thời tiết thế nào? | *不下雨，有风 | 下雨 | 很热
+! 怎么样 zěnmeyàng = thế nào: hỏi tình hình, ý kiến. 天气怎么样？你觉得怎么样？
+! 了 cuối câu báo hiệu tình hình đã thay đổi: 下雨了 (trời mưa rồi — trước đó chưa mưa).
+
+# 我的汉语老师 | Cô giáo tiếng Trung của mình | Trường học, lớp học
+- 我在北京的一个大学学习汉语。 | Mình học tiếng Trung ở một trường đại học tại Bắc Kinh.
+- 我的汉语老师姓王{Wáng}，我们叫她王老师。 | Cô giáo tiếng Trung của mình họ Vương, chúng mình gọi cô là cô Vương.
+- 王老师上课很认真，也很爱笑。 | Cô Vương dạy rất chăm chú, và cũng rất hay cười.
+- 我们班有十八个学生，有的/是越南人，有的/是日本人。 | Lớp mình có mười tám học sinh, có bạn là người Việt Nam, có bạn là người Nhật.
+- 上课的时候，老师说汉语，我们也说汉语。 | Trong giờ học, cô nói tiếng Trung, chúng mình cũng nói tiếng Trung.
+- 汉字很难，可是很有意思。 | Chữ Hán rất khó, nhưng rất thú vị.
+- 我每天写二十个汉字。 | Mỗi ngày mình viết hai mươi chữ Hán.
+? 阿南的老师姓什么？ ~ Cô giáo của A Nam họ gì? | *王 | 李 | 小
+? 阿南的班有几个学生？ ~ Lớp A Nam có mấy học sinh? | *十八个 | 二十个 | 八个
+? 阿南觉得汉字怎么样？ ~ A Nam thấy chữ Hán thế nào? | *很难，但是很有意思 | 不难 | 没有意思
+! 姓 xìng (họ) và 叫 jiào (tên gọi): 我姓王，叫王小雨. Hỏi lịch sự: 您贵姓？
+! 有的……有的…… = có người/cái thì…, có người/cái thì…: 有的/是越南人，有的/是日本人.
+
+# 你在做什么？ | Bạn đang làm gì thế? | Gọi điện thoại, hành động đang diễn ra
+阿南：喂，小雨，你在做什么？ | A lô, Tiểu Vũ, bạn đang làm gì thế?
+小雨：我正在看电视。你呢？ | Mình đang xem ti vi. Còn bạn?
+阿南：我在家里写/作业，有一个字我不认识。 | Mình đang làm bài tập ở nhà, có một chữ mình không biết.
+小雨：什么字？你说说。 | Chữ gì? Bạn nói thử xem.
+阿南：左边是"日"，右边是"月"。 | Bên trái là chữ "日" (mặt trời), bên phải là chữ "月" (mặt trăng).
+小雨：这个字是"明"，"明天"的"明"。你在手机上查一下吧。 | Chữ này là "明", chữ "明" trong "明天". Bạn tra trên điện thoại một chút đi.
+阿南：好的，谢谢你！明天见！ | Được rồi, cảm ơn bạn! Mai gặp nhé!
+? 小雨在做什么？ ~ Tiểu Vũ đang làm gì? | *看电视 | 写作业 | 睡觉
+? 阿南在哪儿？ ~ A Nam đang ở đâu? | *家里 | 学校 | 图书馆
+? 小雨让阿南怎么做？ ~ Tiểu Vũ bảo A Nam làm thế nào? | *在手机上查一下 | 去问老师 | 明天再写
+! 在 / 正在 + động từ = đang làm gì: 我在看电视, 我正在看电视.
+! 喂 wéi là "a lô" khi nghe điện thoại (khi gọi người khác thì đọc wèi).
+! 动词 + 一下 = làm thử một chút, giọng nhẹ nhàng: 查一下, 看一下.
+
+# 医院在哪儿？ | Bệnh viện ở đâu? | Hỏi đường
+阿南：请问，医院在哪儿？ | Cho hỏi, bệnh viện ở đâu ạ?
+老人：医院啊，不远。你往前走，到路口往右。 | Bệnh viện à, không xa đâu. Cháu đi thẳng lên trước, đến ngã tư rẽ phải.
+阿南：到路口往右，对吗？ | Đến ngã tư rẽ phải, đúng không ạ?
+老人：对。医院在一个商店旁边，商店前边有很多车。 | Đúng. Bệnh viện ở cạnh một cửa hàng, trước cửa hàng có rất nhiều xe.
+阿南：走路要多长时间？ | Đi bộ mất bao lâu ạ?
+老人：十/分钟就到了。 | Mười phút là tới.
+阿南：谢谢您！ | Cảm ơn ông ạ!
+老人：不客气！ | Không có gì!
+? 医院远吗？ ~ Bệnh viện có xa không? | *不远 | 很远 | 不知道
+? 到路口以后怎么走？ ~ Đến ngã tư thì đi thế nào? | *往右 | 往左 | 往前
+? 走路要多长时间？ ~ Đi bộ mất bao lâu? | *十/分钟 | 一个小时 | 五分钟
+! Nơi chốn + 在 + vị trí: 医院在商店旁边 (bệnh viện ở cạnh cửa hàng). Phương vị từ: 前边, 后边, 左边, 右边, 旁边, 中间.
+! 往 wǎng + hướng = đi về phía: 往前走, 往右 (từ HSK 2, rất cần khi hỏi đường).
+
+# 我生病了 | Mình bị ốm rồi | Sức khoẻ, đi khám bệnh
+医生：你哪儿不舒服？ | Cháu khó chịu ở đâu?
+阿南：我头很热，身体也很累，不想吃饭。 | Đầu cháu rất nóng, người cũng mệt, không muốn ăn cơm.
+医生：昨天晚上你几点睡觉的？ | Tối qua cháu ngủ lúc mấy giờ?
+阿南：两点。我在电脑上看电影了。 | Hai giờ ạ. Cháu xem phim trên máy tính.
+医生：太晚了！你生病了，要多喝水，多休息。 | Muộn quá! Cháu bị ốm rồi, phải uống nhiều nước, nghỉ ngơi nhiều.
+阿南：明天我能去上课吗？ | Ngày mai cháu đi học được không ạ?
+医生：明天别去了，在家睡觉吧。 | Ngày mai đừng đi nữa, ở nhà ngủ đi.
+? 阿南怎么了？ ~ A Nam bị sao? | *生病了 | 很饿 | 想看电影
+? 阿南昨天几点睡觉？ ~ Hôm qua A Nam đi ngủ lúc mấy giờ? | *两点 | 十二点 | 十一点
+? 医生让阿南明天做什么？ ~ Bác sĩ bảo ngày mai A Nam làm gì? | *在家休息 | 去上课 | 去医院
+! 别 bié + động từ = đừng: 别去了 (đừng đi nữa).
+! 多 + động từ = làm nhiều hơn: 多喝水, 多休息. Đặt 多 trước động từ, không nói 喝水多.
+
+# 生日快乐！ | Chúc mừng sinh nhật! | Sinh nhật, tặng quà
+小雨：阿南，生日快乐！这是给你的。 | A Nam, chúc mừng sinh nhật! Cái này tặng bạn.
+阿南：谢谢！是什么东西？ | Cảm ơn! Là cái gì vậy?
+小雨：你打开看看。 | Bạn mở ra xem đi.
+阿南：是一个杯子！上边还有我的名字！ | Là một cái cốc! Trên đó còn có tên mình nữa!
+小雨：你喜欢吗？ | Bạn có thích không?
+阿南：非常喜欢！今天晚上我们一起吃饭吧，我请你。 | Rất thích! Tối nay chúng mình cùng đi ăn nhé, mình mời bạn.
+小雨：好啊！我还想唱歌。 | Được đấy! Mình còn muốn đi hát nữa.
+? 小雨送阿南什么？ ~ Tiểu Vũ tặng A Nam cái gì? | *一个杯子 | 一本书 | 一个手机
+? 杯子上边有什么？ ~ Trên cái cốc có gì? | *阿南的名字 | 小雨的名字 | 汉字"快乐"
+? 今天晚上谁请吃饭？ ~ Tối nay ai mời ăn cơm? | *阿南 | 小雨 | 老师
+! 动词重叠 (lặp động từ): 看看, 试试, 说说 — làm thử, làm một chút, giọng nhẹ nhàng thân mật.
+! 我请你 = mình mời bạn (mình trả tiền).
+
+# 星期天你做什么？ | Chủ nhật bạn làm gì? | Sở thích, cuối tuần
+- 星期天不上课，我常常很晚起床。 | Chủ nhật không phải đi học, mình thường dậy rất muộn.
+- 上午我去打球，我最喜欢打球。 | Buổi sáng mình đi chơi bóng, mình thích chơi bóng nhất.
+- 下午我跟朋友去书店买书，或者去看电影。 | Buổi chiều mình cùng bạn đi hiệu sách mua sách, hoặc đi xem phim.
+- 小雨的爱好是唱歌，她唱歌非常好听。 | Sở thích của Tiểu Vũ là ca hát, cô ấy hát rất hay.
+- 晚上我给妈妈打电话，告诉她我在北京很好。 | Buổi tối mình gọi điện cho mẹ, nói với mẹ là mình ở Bắc Kinh rất ổn.
+- 妈妈说："别忘了多吃饭，多休息！" | Mẹ nói: "Đừng quên ăn nhiều, nghỉ ngơi nhiều nhé!"
+? 星期天阿南上午做什么？ ~ Sáng Chủ nhật A Nam làm gì? | *打球 | 买书 | 唱歌
+? 小雨的爱好是什么？ ~ Sở thích của Tiểu Vũ là gì? | *唱歌 | 打球 | 看电影
+? 晚上阿南给谁打电话？ ~ Buổi tối A Nam gọi điện cho ai? | *妈妈 | 小雨 | 老师
+! 给 gěi + người + 打电话 = gọi điện cho ai: 我给妈妈打电话. Không nói 打电话给妈妈 sai, nhưng cách trên thông dụng hơn ở trình độ này.
+! 或者 huòzhě (HSK 2) = hoặc (câu trần thuật); câu hỏi dùng 还是: 你喝茶还是喝水？
+
+# 坐火车去上海 | Đi tàu hoả đến Thượng Hải | Du lịch, phương tiện
+阿南：放假了！我想去上海玩儿。 | Được nghỉ rồi! Mình muốn đi Thượng Hải chơi.
+小雨：你坐飞机去还是坐火车去？ | Bạn đi máy bay hay đi tàu hoả?
+阿南：飞机票太贵了，我坐火车去。 | Vé máy bay đắt quá, mình đi tàu hoả.
+小雨：坐火车要五个小时，你可以在车上看书。 | Đi tàu mất năm tiếng, bạn có thể đọc sách trên tàu.
+阿南：你跟我一起去吧！ | Bạn đi cùng mình đi!
+小雨：我很想去，可是我要回家看爷爷奶奶。 | Mình rất muốn đi, nhưng mình phải về nhà thăm ông bà.
+阿南：没关系，我给你买上海的东西！ | Không sao, mình sẽ mua đồ Thượng Hải cho bạn!
+? 阿南怎么去上海？ ~ A Nam đi Thượng Hải bằng gì? | *坐火车 | 坐飞机 | 开车
+? 为什么阿南不坐飞机？ ~ Tại sao A Nam không đi máy bay? | *机票太贵了 | 飞机太慢了 | 他不喜欢飞机
+? 小雨为什么不去？ ~ Tại sao Tiểu Vũ không đi? | *要回家看爷爷奶奶 | 她生病了 | 她要上课
+! 坐 + phương tiện + 去 + nơi chốn: 坐火车去上海 (đi tàu hoả đến Thượng Hải).
+! A 还是 B？ = A hay B? (câu hỏi lựa chọn): 坐飞机还是坐火车？
