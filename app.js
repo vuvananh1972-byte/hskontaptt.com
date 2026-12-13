@@ -7,9 +7,9 @@ const WP = (window.PROMPTS && window.PROMPTS.writing) || [], SP = (window.PROMPT
 const VBYID = {}; V.forEach((w, i) => { w.idx = i; VBYID[w.id] = w; });
 const NEW_DAYS = Math.ceil(V.length / PER_DAY);
 const TOTAL_DAYS = FULL ? 60 : NEW_DAYS + 5;
-const PARTS = !FULL ? [['vocab', 'Từ vựng', 20], ['test', 'Kiểm tra cuối ngày', 10]] : [
-  ['vocab', 'Từ vựng', 15], ['grammar', 'Ngữ pháp', 10], ['reading', 'Đọc hiểu', 10],
-  ['listening', 'Luyện nghe', 8], ['writing', 'Luyện viết', 7], ['speaking', 'Luyện nói', 5], ['test', 'Kiểm tra cuối ngày', 5]
+const PARTS = !FULL ? [['vocab', 'Từ vựng', 13], ['hanzi', 'Viết chữ', 5], ['text', 'Bài khoá', 7], ['test', 'Kiểm tra cuối ngày', 5]] : [
+  ['vocab', 'Từ vựng', 12], ['hanzi', 'Viết chữ', 3], ['text', 'Bài khoá', 6], ['grammar', 'Ngữ pháp', 8], ['reading', 'Đọc hiểu', 8],
+  ['listening', 'Luyện nghe', 7], ['writing', 'Luyện viết', 6], ['speaking', 'Luyện nói', 5], ['test', 'Kiểm tra cuối ngày', 5]
 ];
 const POSVI = { n: 'danh từ', v: 'động từ', vn: 'động/danh từ', a: 'tính từ', an: 'tính/danh từ', ad: 'tính/phó từ', d: 'phó từ', b: 'từ khu biệt', g: 'ngữ tố', q: 'lượng từ', qv: 'lượng từ', t: 'thời gian', p: 'giới từ', r: 'đại từ', f: 'phương vị', nz: 'danh từ riêng', c: 'liên từ', cc: 'liên từ', s: 'nơi chốn', nr: 'tên riêng', m: 'số từ', mq: 'số lượng', y: 'trợ từ ngữ khí', u: 'trợ từ', l: 'quán ngữ/thành ngữ', z: 'trạng thái từ', o: 'tượng thanh', h: 'tiền tố', k: 'hậu tố', nt: 'tên tổ chức', tg: 'thời gian' };
 
@@ -159,7 +159,7 @@ function quiz(el, qs, onDone, opts = {}) {
 }
 
 /* ---------- Router ---------- */
-const routes = { home, lesson, review, tests, progress, mistakes, dict, settings, test: testPage, download };
+const routes = { home, lesson, review, tests, progress, mistakes, dict, settings, test: testPage, download, texts: textsPage, write: writePage };
 function go() {
   const [r, a, b] = (location.hash.slice(2) || 'home').split('/');
   $$('#nav a').forEach(x => x.classList.toggle('on', x.getAttribute('href') === '#/' + r));
@@ -205,6 +205,8 @@ function planNote(d, k) {
   if (k === 'grammar') return `<span class="mut small">(${grammarOfDay(d).map(g => esc(g.title)).join(' · ')})</span>`;
   if (k === 'reading') return `<span class="mut small">(${esc(readingOfDay(d).title)})</span>`;
   if (k === 'listening') return `<span class="mut small">(${esc(listeningOfDay(d).title)})</span>`;
+  if (k === 'text' && TX.length) return `<span class="mut small">(<span class="zh">${esc(TX[textIndexOfDay(d)].t)}</span>)</span>`;
+  if (k === 'hanzi') return `<span class="mut small">(${hanziOfDay(d).length} chữ)</span>`;
   return '';
 }
 function calendar(cur) {
@@ -223,7 +225,7 @@ function lesson(dArg, partArg) {
     <div class="tabs">${PARTS.map((p, i) => `<a class="tab ${p[0] === part ? 'on' : ''}" href="#/lesson/${d}/${p[0]}">${(dd.parts[p[0]]) ? '<span class="ck">✓</span> ' : ''}${i + 1}. ${p[1]} <span class="mut small">${p[2]}′</span></a>`).join('')}</div>
     <div id="part"></div>`;
   if (!timerOn) startTimer();
-  ({ vocab: partVocab, grammar: partGrammar, reading: partReading, listening: partListening, writing: partWriting, speaking: partSpeaking, test: partTest })[part](d, $('#part'));
+  ({ vocab: partVocab, hanzi: partHanzi, text: partText, grammar: partGrammar, reading: partReading, listening: partListening, writing: partWriting, speaking: partSpeaking, test: partTest })[part](d, $('#part'));
 }
 function markPart(d, k, extra) { const dd = day(d); dd.parts[k] = Object.assign({ date: today() }, extra || {}); save(); }
 function nextBtn(d, k) { const i = PARTS.findIndex(p => p[0] === k); const n = PARTS[i + 1]; return n ? `<a class="btn pri" href="#/lesson/${d}/${n[0]}">Tiếp: ${n[1]} →</a>` : ''; }
@@ -383,16 +385,17 @@ function dailyQuestions(d) {
   pick(news, 10).forEach((w, i) => qs.push(vocabQ(w, VTYPES[i % VTYPES.length], pool)));
   olds.forEach((w, i) => { const q = vocabQ(w, VTYPES[(i + 2) % VTYPES.length], pool); q.kind = 'Từ cũ'; qs.push(q); });
   if (olds.length < 5) pick(news, 5 - olds.length).forEach((w, i) => qs.push(vocabQ(w, VTYPES[(i + 3) % VTYPES.length], pool)));
-  if (!FULL) { const more = pick(news.filter(w => !qs.some(q => q.ref === w.id)), 5); more.forEach((w, i) => qs.push(vocabQ(w, VTYPES[(i + 1) % VTYPES.length], pool))); return qs; }
+  if (!FULL) { const more = pick(news.filter(w => !qs.some(q => q.ref === w.id)), 5); more.forEach((w, i) => qs.push(vocabQ(w, VTYPES[(i + 1) % VTYPES.length], pool))); qs.push(...textQs(textIndexOfDay(d), 2)); return qs; }
   const gs = G.slice(0, Math.min(d, G.length)); const todayG = grammarOfDay(d); const prevG = gs.filter(g => !todayG.includes(g));
   qs.push(...grammarQs(todayG, prevG.length ? 3 : 5), ...(prevG.length ? grammarQs(prevG, 2) : []));
   qs.push(...passageQs(readingOfDay(d), 2, 'Đọc hiểu'));
+  qs.push(...textQs(textIndexOfDay(d), 1));
   return qs;
 }
 function partTest(d, el) {
   const dd = day(d);
   el.innerHTML = `<div class="card"><h2 style="margin-top:0">Kiểm tra cuối ngày ${d}</h2>
-    <p class="mut">${FULL ? '10 từ mới · 5 từ cũ · 5 câu ngữ pháp · 2 câu đọc hiểu' : '15 câu về từ mới hôm nay · 5 câu ôn từ cũ (nghĩa, pinyin, nghe, điền từ vào câu)'}. Đạt từ ${PASS}% trở lên để hoàn thành ngày. Câu sai được ghi vào Sổ lỗi sai và từ sai sẽ được ôn lại sớm hơn.</p>
+    <p class="mut">${FULL ? '10 từ mới · 5 từ cũ · 5 câu ngữ pháp · 2 câu đọc hiểu · 1 câu bài khoá' : '15 câu về từ mới hôm nay · 5 câu ôn từ cũ (nghĩa, pinyin, nghe, điền từ vào câu) · 2 câu về bài khoá'}. Đạt từ ${PASS}% trở lên để hoàn thành ngày. Câu sai được ghi vào Sổ lỗi sai và từ sai sẽ được ôn lại sớm hơn.</p>
     ${dd.test ? `<div class="score ${dd.test.score >= PASS ? 'pass' : 'fail'}">Lần gần nhất: ${dd.test.score}% (${fmtDate(dd.test.date)}) · Lần làm: ${dd.test.tries || 1}</div>` : ''}
     <div id="tq"></div><div id="tsum"></div></div>`;
   quiz($('#tq'), dailyQuestions(d), (sc, ok, n, wrong) => {
@@ -520,6 +523,8 @@ function settings() {
     <div class="card"><h3 style="margin-top:0">Về nội dung</h3><p class="small">• Từ vựng: ${V.length} từ thuộc cấp ${LEVEL} trong danh sách HSK 3.0 (chỉ các từ mới của cấp ${LEVEL}, không gồm từ của các cấp khác và không lẫn HSK 2.0). Nguồn: dự án mở <a href="https://github.com/drkameleon/complete-hsk-vocabulary" target="_blank">complete-hsk-vocabulary</a> (MIT), nghĩa tiếng Anh theo CC-CEDICT, nghĩa tiếng Việt do Claude biên dịch – nên đối chiếu với Hanzii khi gặp từ nhiều nghĩa.<br>
       • App dạy ${PER_DAY} từ/ngày từ Ngày 1 đến Ngày ${NEW_DAYS}, các ngày sau (đến Ngày ${TOTAL_DAYS}) dùng để củng cố từ khó và làm kiểm tra tổng hợp.<br>
       ${FULL ? '• Bài đọc, bài nghe, ngữ pháp, đề viết và nói được soạn riêng cho app theo trình độ HSK 6; phần nghe dùng giọng đọc của máy tính.' : '• Cấp 1–5 tập trung vào từ vựng (nghĩa, pinyin, phát âm, câu ví dụ, kết hợp từ). Nghĩa tiếng Việt, câu ví dụ và kết hợp từ do Claude biên soạn; pinyin câu ví dụ được tạo tự động, có thể sai thanh điệu ở vài chữ đa âm.'}<br>
+      • Bài khoá: ${TX.length} bài cho cấp ${LEVEL}, do Claude soạn riêng cho app (tham khảo khung chủ đề của giáo trình chuẩn HSK nhưng không chép nội dung sách); pinyin tạo tự động theo từ điển, có thể lệch ở vài chữ đa âm.<br>
+      • Viết chữ: dữ liệu nét chữ từ dự án mở <a href="https://github.com/skishore/makemeahanzi" target="_blank">Make Me a Hanzi</a> (giấy phép Arphic Public License, xem lib/ARPHICPL.TXT), hoạt hình và luyện viết bằng thư viện <a href="https://hanziwriter.org" target="_blank">Hanzi Writer</a> (MIT).<br>
       • Toàn bộ từ vựng HSK 1–6 có thể tải về ở mục <a href="#/download">Tải tài liệu</a>.</p></div>`;
   $('#sd').onchange = e => { S.startDate = e.target.value; save(); };
   if ($('#vc')) $('#vc').onchange = e => { S.settings.voice = e.target.value; save(); };
@@ -543,5 +548,6 @@ document.title = `Ôn luyện HSK ${LEVEL} – HSK 3.0`;
 $('#brand').innerHTML = `汉语 <b>HSK</b> <select id="lvSel" title="Chọn cấp độ">${[1, 2, 3, 4, 5, 6].map(n => `<option value="${n}" ${n === LEVEL ? 'selected' : ''}>Cấp ${n}</option>`).join('')}</select>`;
 $('#lvSel').onchange = e => setLevel(+e.target.value);
 $('#tgoal').textContent = '/ ' + GOAL + ':00'; $('#timer').title = 'Đồng hồ học hôm nay (mục tiêu ' + GOAL + ' phút)';
-$('#footText').innerHTML = `Từ vựng: danh sách HSK 3.0 cấp ${LEVEL} (dự án mở <i>complete-hsk-vocabulary</i>, MIT; nghĩa tiếng Anh từ CC-CEDICT, CC BY-SA 4.0). Tiến độ học chỉ lưu trên máy của bạn. · <a href="#/download">Tải bộ từ vựng HSK 1–6</a>`;
+$('#footText').innerHTML = `Từ vựng: danh sách HSK 3.0 cấp ${LEVEL} (dự án mở <i>complete-hsk-vocabulary</i>, MIT; nghĩa tiếng Anh từ CC-CEDICT, CC BY-SA 4.0). Nét chữ: Make Me a Hanzi (Arphic PL) và Hanzi Writer (MIT). Tiến độ học chỉ lưu trên máy của bạn. · <a href="#/download">Tải bộ từ vựng HSK 1–6</a>`;
 renderTimer(); go();
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => { });

@@ -7,7 +7,7 @@ https://vuvananh1972-byte.github.io/hskontaptt.com/
 CHỌN CẤP ĐỘ
 - Lần đầu mở app sẽ hỏi chọn cấp HSK 1–6. Đổi cấp bằng ô chọn "Cấp ..." trên thanh trên cùng hoặc trong Cài đặt.
 - Mỗi cấp có tiến độ riêng. HSK 1: 20 từ/ngày, HSK 2: 25 từ/ngày, HSK 3–6: 30 từ/ngày.
-- Cấp 1–5: mỗi ngày 2 phần (Từ vựng 20' + Kiểm tra 10', 20 câu), mục tiêu 30 phút; sau khi học hết từ mới có 5 ngày củng cố.
+- Cấp 1–5: mỗi ngày 4 phần (Từ vựng 13' → Viết chữ 5' → Bài khoá 7' → Kiểm tra 5', 22 câu), mục tiêu 30 phút; sau khi học hết từ mới có 5 ngày củng cố.
 - Cấp 6: lộ trình 60 ngày đầy đủ 7 phần như hướng dẫn bên dưới.
 - Mục "Tải tài liệu": tải toàn bộ từ vựng HSK 1–6 (Excel / CSV).
 
@@ -19,11 +19,21 @@ Không cần cài đặt, không cần mạng (chỉ cần mạng khi bấm các
 
 MỖI NGÀY HỌC 1 TIẾNG (CẤP 6)
 - Bấm "Bài học hôm nay". Đồng hồ trên góc phải tự chạy, mục tiêu 60 phút.
-- Làm lần lượt 7 phần: Từ vựng (15') → Ngữ pháp (10') → Đọc hiểu (10') → Luyện nghe (8') → Luyện viết (7') → Luyện nói (5') → Kiểm tra cuối ngày (5').
-- Bài kiểm tra cuối ngày: 10 từ mới, 5 từ cũ, 5 câu ngữ pháp, 2 câu đọc hiểu. Đạt 80% thì ngày tiếp theo mở. Chưa đạt thì làm lại.
+- Làm lần lượt 9 phần: Từ vựng (12') → Viết chữ (3') → Bài khoá (6') → Ngữ pháp (8') → Đọc hiểu (8') → Luyện nghe (7') → Luyện viết (6') → Luyện nói (5') → Kiểm tra cuối ngày (5').
+- Bài kiểm tra cuối ngày: 10 từ mới, 5 từ cũ, 5 câu ngữ pháp, 2 câu đọc hiểu, 1 câu bài khoá. Đạt 80% thì ngày tiếp theo mở. Chưa đạt thì làm lại.
 - Mỗi 7 ngày có bài kiểm tra tổng hợp tuần (mục "Kiểm tra"). Từ ngày 46 có thi thử 60 câu, tính giờ 30 phút.
 - Mục "Ôn tập": thẻ từ ôn tập ngắt quãng – từ nào đến hạn sẽ hiện ra mỗi ngày. Nên ôn trước khi học bài mới.
 - "Tiến độ" và "Sổ lỗi sai" theo dõi số từ đã học, điểm từng ngày, thời gian học và các lỗi bạn hay mắc.
+
+BÀI KHOÁ (MỌI CẤP)
+- Mục "Bài khoá" trên thanh trên cùng: danh sách tất cả bài khoá của cấp đang học. Trong bài học mỗi ngày cũng có phần "Bài khoá".
+- Bấm từng câu để nghe; bật/tắt Pinyin và Bản dịch. Nên đọc và làm câu hỏi trước khi xem bản dịch.
+- Cuối bài: viết phần kể lại, bấm "Chép để nhờ Claude sửa" rồi dán cho Claude.
+
+VIẾT CHỮ HÁN
+- Mục "Viết chữ": Nhập môn (nét cơ bản, 7 quy tắc thứ tự nét, ô chữ điền, lỗi hay gặp), Bộ thủ thường gặp, Luyện chữ, In giấy luyện viết.
+- Luyện một chữ: "Xem cách viết" (hoạt hình) → "Tô theo mẫu" → "Viết không mẫu". Viết bằng chuột, bút cảm ứng hoặc ngón tay; viết sai nét app sẽ gợi ý.
+- "In giấy luyện viết": gõ các chữ cần luyện rồi bấm In (hoặc lưu PDF).
 
 PHẦN VIẾT VÀ NÓI
 App không tự chấm được bài viết/bài nói tự do. Viết xong, bấm "Sao chép để nhờ Claude chấm" rồi dán vào cuộc trò chuyện với Claude: bạn sẽ được sửa từng lỗi, viết lại bản HSK 6 và chấm điểm.

@@ -74,3 +74,44 @@ svg text{font-size:11px;fill:#666}
 .lvbtn:hover, .lvbtn.on { border-color: var(--red); box-shadow: 0 0 0 2px rgba(192, 57, 43, .15); }
 #lvSel { font: inherit; font-size: 14px; padding: 2px 4px; border-radius: 6px; border: 0; margin-left: 4px; }
 .foot a { color: inherit; }
+
+/* Bài khoá */
+.ttext{margin-top:6px}
+.tline{display:flex;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.tline:last-child{border-bottom:0}
+.tline .sp{font-weight:700;white-space:nowrap;color:var(--red);font-size:18px;min-width:64px}
+.tline .tbody{flex:1}
+.tzh{font-size:20px;cursor:pointer;line-height:1.7}.tzh:hover{background:#fff6dc}
+.tline.pas .tzh{font-size:19px}
+.tpy{color:var(--red);font-size:14px}.tvi{color:var(--mut);font-size:14px;margin-top:2px}
+.wtab td{padding:4px 6px}.wtab .py{font-size:14px}
+.notes li{margin:6px 0}
+.qv{margin-top:2px}
+.tlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.tcard{text-decoration:none;color:var(--ink);margin:0;display:block}.tcard:hover{border-color:var(--red)}
+
+/* Viết chữ */
+.hzsvg{display:block;background:#fff}
+.hzsvg .b{fill:none;stroke:#d9a7a0;stroke-width:8}
+.hzsvg .g{stroke:#ecc9c4;stroke-width:5;stroke-dasharray:28 20}
+.hzsvg path{fill:#22252b}.hzsvg path.hl{fill:#c0392b}.hzsvg path.gh{fill:#e9e4da}.hzsvg path.tr{fill:#d9d4ca}
+.strip{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.strip>div{display:flex;flex-direction:column;align-items:center;font-size:11px;color:var(--mut)}
+.hzrow{display:flex;gap:22px;flex-wrap:wrap}
+.hzleft{flex:0 0 260px}
+.hzw{width:240px;height:240px;margin:0 auto;border:2px solid #d9a7a0;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg stroke='%23ecc9c4' stroke-width='.6' stroke-dasharray='3 2'%3E%3Cline x1='0' y1='0' x2='100' y2='100'/%3E%3Cline x1='100' y1='0' x2='0' y2='100'/%3E%3Cline x1='50' y1='0' x2='50' y2='100'/%3E%3Cline x1='0' y1='50' x2='100' y2='50'/%3E%3C/g%3E%3C/svg%3E") center/100% 100%;touch-action:none}
+.hzinfo{flex:1;min-width:260px}
+.wlist{display:flex;flex-direction:column;gap:3px;font-size:14px}.wlist .py{font-size:13px}
+.hzgrid{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.hzc{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;font-size:26px;width:52px;height:52px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+.hzc.done{background:var(--ok2);border-color:var(--ok)}.hzc.on{outline:3px solid var(--red)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.scell{border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:3px}
+.rule{padding:8px 0;border-bottom:1px dashed var(--line)}
+.radtab td{vertical-align:middle}.radtab a{text-decoration:none;color:#1a5fb4;margin-right:4px;font-size:20px}
+.sheet .prow{margin-bottom:10px;break-inside:avoid}
+.phead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.phead .zh{font-size:22px}.phead .strip{margin:0}
+.pcells{display:flex;flex-wrap:wrap}.pcells .hzsvg{margin:-1px 0 0 -1px}
+@media print{header.top,.foot,.tabs,.noprint,main>h1{display:none!important}main{padding:0;max-width:none}body{background:#fff}.sheet .pcells .hzsvg{width:68px;height:68px}}
+@media(max-width:700px){.hzleft{flex:1 1 100%}.tline .sp{min-width:48px;font-size:16px}}
+@media(max-width:700px){header.top{gap:8px;padding:8px 12px}nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}nav a{white-space:nowrap;font-size:13px;padding:6px 8px}main{padding:12px}}
